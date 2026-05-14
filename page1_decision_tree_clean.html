@@ -1,0 +1,143 @@
+<style>
+.nd{background:#fff;border:1px solid #E2E8F0;border-radius:8px;margin-bottom:8px;overflow:hidden}
+.nq{padding:11px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;background:#fff}
+.nq:hover{background:#F8FAFC}
+.nn{width:26px;height:26px;border-radius:50%;background:#DBEAFE;color:#1D4ED8;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;font-family:Courier New,monospace}
+.nt{font-size:13px;font-weight:700;flex:1;color:#0F172A}
+.nc{color:#94A3B8;font-size:11px;transition:transform .2s}
+.na{display:none;padding:0 14px 12px 50px}
+.ar{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-top:1px solid #F1F5F9;font-size:13px;color:#475569}
+.ar:first-child{border-top:none}
+.cd{font-size:11px;font-weight:700;padding:2px 7px;border-radius:7px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.cy{background:#DCFCE7;color:#15803D}
+.cn{background:#FEE2E2;color:#B91C1C}
+.cw{background:#FEF3C7;color:#B45309}
+.tg{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;margin-left:4px}
+.tok{background:#DCFCE7;color:#15803D}
+.tap{background:#FEF3C7;color:#B45309}
+.tbl{background:#FEE2E2;color:#B91C1C}
+.cd2{font-family:Courier New,monospace;font-size:11px;background:#F1F5F9;padding:1px 5px;border-radius:3px;color:#334155}
+.sh{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#94A3B8;margin:1.25rem 0 8px;padding-left:2px}
+.intro{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px;padding:1rem;margin-bottom:1.25rem;font-size:13px;color:#1E40AF;line-height:1.6}
+.intro strong{font-weight:700}
+</style>
+
+<div style="font-family:Arial,sans-serif;font-size:14px;color:#0F172A;max-width:860px">
+
+<div style="background:#1B2A4A;padding:1.25rem 1.5rem;border-radius:8px;margin-bottom:1rem">
+  
+  <div style="font-size:18px;font-weight:700;color:#fff;margin-bottom:4px">When does your quote need approval?</div>
+  <div style="font-size:12px;color:#90A4AE">Work through each question before you hit Submit in DealHub</div>
+  <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+    
+    
+  </div>
+</div>
+
+<div class="intro">&#128256; <strong>How to use:</strong> Click any question to expand it. Every answer ends with <span class="tg tok">&#10003; Continue</span>, <span class="tg tap">&#9873; Approval triggered</span>, or <span class="tg tbl">&#10007; Fix first</span>. Work through all 9 questions before submitting a quote.</div>
+
+<div class="sh">Step 1 — Before you open DealHub</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">1</div><div class="nt">Is the Opportunity Record Type set to <strong>New Business</strong>?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">Yes</span><div>Correct. DealHub playbook auto-sets to <span class="cd2">Sales</span>. Continue. <span class="tg tok">&#10003; Continue</span></div></div>
+    <div class="ar"><span class="cd cn">No</span><div>Stop — fix the Record Type first. Wrong type = wrong playbook, wrong approval chain, wrong contract template. <span class="tg tbl">&#10007; Fix first</span></div></div>
+  </div>
+</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">2</div><div class="nt">Does the Opportunity already have an open Quote in DealHub?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">No</span><div>Click <span class="cd2">Create Quote</span> at the top of the Opportunity. DealHub auto-creates your account. <span class="tg tok">&#10003; Continue</span></div></div>
+    <div class="ar"><span class="cd cw">Yes — Draft</span><div>Open the existing draft. Never create duplicates — breaks approval tracking. <span class="tg tok">&#10003; Open draft</span></div></div>
+    <div class="ar"><span class="cd cn">Yes — Submitted</span><div><strong>Recall</strong> the submitted quote first, then edit. Do not create a second quote. <span class="tg tbl">&#10007; Recall first</span></div></div>
+  </div>
+</div>
+
+<div class="sh">Step 2 — General questions in DealHub</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">3</div><div class="nt">Will you use <strong>Standard Order Form format</strong>?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">Yes (default)</span><div>Insider's standard terms apply. No editing needed. No approval triggered here. <span class="tg tok">&#10003; No approval</span></div></div>
+    <div class="ar"><span class="cd cn">No — custom terms</span><div>Approval workflow triggered immediately. Every deviation requires internal approval before DealRoom opens. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+  </div>
+</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">4</div><div class="nt">Will the customer upload their own contract (redlining)?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">No</span><div>Standard flow. Customer signs Insider's Order Form via DealRoom. <span class="tg tok">&#10003; Standard flow</span></div></div>
+    <div class="ar"><span class="cd cn">Yes</span><div>Select Yes on "Will you upload a custom contract?" RevOps must review terms before you send the DealRoom. <span class="tg tap">&#9873; RevOps review required</span></div></div>
+  </div>
+</div>
+
+<div class="sh">Step 3 — Product and pricing</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">5</div><div class="nt">What <strong>Limit Period</strong> are you selecting?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">Monthly</span><div>No approval required. Limit Quantity = quantity you entered. <span class="tg tok">&#10003; No approval</span></div></div>
+    <div class="ar"><span class="cd cn">Quarterly</span><div>Approval triggered. Limit Quantity auto-sets to Quantity &times; 3. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+    <div class="ar"><span class="cd cn">Annual or Custom</span><div>Approval triggered. Any non-Monthly period requires internal approval. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+  </div>
+</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">6</div><div class="nt">What <strong>Sales Discount</strong> are you applying?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">SMS/WhatsApp — 0%</span><div>Standard. No discount expected on SMS/WhatsApp. <span class="tg tok">&#10003; No approval</span></div></div>
+    <div class="ar"><span class="cd cn">SMS/WhatsApp — any %</span><div>Any discount on SMS/WhatsApp triggers approval. Non-negotiable. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+    <div class="ar"><span class="cd cy">Other — 0 to 40%</span><div>Rep approves internally in DealHub. No line manager required. <span class="tg tok">&#10003; Rep-level approval</span></div></div>
+    <div class="ar"><span class="cd cw">Other — 40 to 60%</span><div>Reporting Line Manager approval required. DealHub routes automatically. <span class="tg tap">&#9873; Manager approval</span></div></div>
+    <div class="ar"><span class="cd cn">Other — over 60%</span><div>Senior approval required. Check the named approver in Approval Workflow before submitting. <span class="tg tap">&#9873; Senior approval</span></div></div>
+  </div>
+</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">7</div><div class="nt">Are you removing <strong>Flex Fee</strong> or excluding <strong>Tier</strong>?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">No — keeping both</span><div>Standard. Flex Fee = PPU &times; 1.5 automatically. No approval needed. <span class="tg tok">&#10003; No approval</span></div></div>
+    <div class="ar"><span class="cd cn">Yes — removing either</span><div>Approval triggered. Adjust values in DealHub. Check with RevOps if unsure. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+  </div>
+</div>
+
+<div class="sh">Step 4 — Payment and billing</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">8</div><div class="nt">Are you deviating from <strong>standard commercial terms</strong>?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">All standard</span><div>In Advance &middot; 15-day payment &middot; 30-day notice &middot; 15% CPI &middot; No termination right &middot; Annual billing &middot; No opt-out &middot; Start 1st/14th/16th &middot; Min 12 months &middot; Customer Data Platform included. <span class="tg tok">&#10003; No approval</span></div></div>
+    <div class="ar"><span class="cd cn">Any deviation</span><div>Approval triggered. Select No on "Standard Order Form format?" to unlock fields. Each deviation is reviewed separately. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+  </div>
+</div>
+
+<div class="nd">
+  <div class="nq" onclick="var a=this.nextElementSibling;a.style.display=a.style.display=='block'?'none':'block';this.querySelector('.nc').style.transform=a.style.display=='block'?'rotate(180deg)':''">
+    <div class="nn">9</div><div class="nt">Is this a <strong>buyout / vendor replacement deal</strong>?</div><div class="nc">&#9660;</div>
+  </div>
+  <div class="na">
+    <div class="ar"><span class="cd cy">No</span><div>Leave BuyOut Period at 0. Continue with standard terms. <span class="tg tok">&#10003; No action</span></div></div>
+    <div class="ar"><span class="cd cn">Yes</span><div>Enter months to pause invoicing in <span class="cd2">BuyOut Period [Months]</span>. Confirm the exact months with RevOps. Deviates from standard Invoice Start Date — approval triggered. <span class="tg tap">&#9873; Approval triggered</span></div></div>
+  </div>
+</div>
+
+<div style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid #E2E8F0;font-size:11px;color:#94A3B8"></div>
+</div>
